@@ -1,5 +1,11 @@
 # Sorex
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="sorex — A featherweight FLTK browser for machines the modern web forgot. Fork of Dillo, hardened for speed, scriptable from the shell. Tier 2 of the Aetheris browser family." width="100%">
+</p>
+<!-- visual:end -->
+
 **sorex, sorecis** *(m.) - shrew.* The smallest mammal with a real bite: a
 metabolism fast enough to starve overnight, eyesight poor enough to work in the
 dark. That is the brief.
