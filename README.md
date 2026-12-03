@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="sorex — A featherweight FLTK browser for machines the modern web forgot. Fork of Dillo, hardened for speed, scriptable from the shell. Tier 2 of the Aetheris browser family." width="100%">
+  <img src="assets/readme/card.svg" alt="sorex — A featherweight FLTK browser for machines the modern web forgot — a hardened, shell-scriptable fork of Dillo." width="100%">
 </p>
 <!-- visual:end -->
 
