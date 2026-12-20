@@ -1,0 +1,54 @@
+{
+  "$comment": "Every binary asset needs an entry. See drsamonline/gate-kit's assets gate.",
+  "assets": [
+    {
+      "path": "assets/readme/card.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, badge or card this project ships"
+    },
+    {
+      "path": "doc/dillo.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, badge or card this project ships"
+    },
+    {
+      "path": "icons/128x128/dillo.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, badge or card this project ships"
+    },
+    {
+      "path": "icons/48x48/dillo.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, badge or card this project ships"
+    },
+    {
+      "path": "test/html/render/pic.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, badge or card this project ships"
+    },
+    {
+      "path": "test/html/render/svg-current-color.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, badge or card this project ships"
+    },
+    {
+      "path": "test/html/render/svg-current-color.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, badge or card this project ships"
+    }
+  ]
+}

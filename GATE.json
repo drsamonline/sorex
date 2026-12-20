@@ -1,0 +1,6 @@
+{
+  "$comment": "What is not a page. devdoc/ holds developer documentation pages; they are not served by the app and their resources are not the app's.",
+  "ignore": [
+    "devdoc/"
+  ]
+}
